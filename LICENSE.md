@@ -1,4 +1,4 @@
-# Custom License
+# Personal & Educational Use License
 
 Copyright (c) 2025 Sahil Bhuva
 

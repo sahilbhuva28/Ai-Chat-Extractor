@@ -43,4 +43,4 @@ This license automatically terminates if you violate any of these restrictions a
 
 ---
 
-*Last updated: 29/09/2025*
+*Last updated: September 29, 2025*
